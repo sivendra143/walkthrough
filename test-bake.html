@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><title>bake test</title>
+<style>html,body{margin:0;height:100%;background:#111}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script></head>
+<body><canvas id="v"></canvas>
+<script type="module">
+import * as THREE from 'three';
+const bake = await (await fetch('bakes/sai-flat/room-test.ship.json')).json();
+const r = new THREE.WebGLRenderer({canvas: document.getElementById('v'), antialias: true});
+r.setSize(innerWidth, innerHeight); r.outputColorSpace = THREE.SRGBColorSpace;
+r.toneMapping = THREE.AgXToneMapping; r.toneMappingExposure = 1.0;
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0b0f12);
+const [W,H,D] = bake.size;
+for (const g of bake.grids) {
+  const vs = bake.verts.slice(g.start, g.start + g.nu * g.nv);
+  const pos = new Float32Array(vs.length*3), col = new Float32Array(vs.length*3), idx = [];
+  vs.forEach((v,i) => { pos[i*3]=v.p[0]; pos[i*3+1]=v.p[1]; pos[i*3+2]=v.p[2]; col[i*3]=v.c[0]; col[i*3+1]=v.c[1]; col[i*3+2]=v.c[2]; });
+  for (let i=0;i<g.nu-1;i++) for (let j=0;j<g.nv-1;j++) { const a=i*g.nv+j, b2=(i+1)*g.nv+j; idx.push(a,b2,a+1, a+1,b2,b2+1); }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos,3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col,3));
+  geo.setIndex(idx);
+  const m = new THREE.MeshBasicMaterial({vertexColors: true, side: THREE.DoubleSide});
+  scene.add(new THREE.Mesh(geo, m));
+}
+// the opening, so the eye reads it as a window rather than a hole
+const w = bake.window, f = 0.06;
+const frameM = new THREE.MeshBasicMaterial({color: 0x1b1b1b});
+const add = (w2,h2,x,y,z) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w2,h2,f), frameM); m.position.set(x,y,z); scene.add(m); };
+add(w.a1-w.a0+0.12, 0.06, (w.a0+w.a1)/2, w.y0, D-0.03); add(w.a1-w.a0+0.12, 0.06, (w.a0+w.a1)/2, w.y1, D-0.03);
+add(0.06, w.y1-w.y0, w.a0, (w.y0+w.y1)/2, D-0.03); add(0.06, w.y1-w.y0, w.a1, (w.y0+w.y1)/2, D-0.03);
+const cam = new THREE.PerspectiveCamera(60, innerWidth/innerHeight, 0.05, 100);
+cam.position.set(W*0.5, 1.55, 0.5); cam.lookAt(W*0.5, 1.35, D);
+const q = new URLSearchParams(location.search);
+if (q.get('cam') === 'window') { cam.position.set(W*0.35, 1.6, D*0.35); cam.lookAt(W*0.55, 1.2, D); }
+r.render(scene, cam);
+document.title = 'bake ok';
+</script></body></html>

@@ -1,0 +1,29 @@
+{
+ "sofa_02": {
+  "file": "sofa_02/sofa_02.gltf"
+ },
+ "CoffeeTable_01": {
+  "file": "CoffeeTable_01/CoffeeTable_01.gltf"
+ },
+ "dining_chair_02": {
+  "file": "dining_chair_02/dining_chair_02.gltf"
+ },
+ "drawer_cabinet": {
+  "file": "drawer_cabinet/drawer_cabinet.gltf"
+ },
+ "modern_ceiling_lamp_01": {
+  "file": "modern_ceiling_lamp_01/modern_ceiling_lamp_01.gltf"
+ },
+ "metal_office_desk": {
+  "file": "metal_office_desk/metal_office_desk.gltf"
+ },
+ "mid_century_lounge_chair": {
+  "file": "mid_century_lounge_chair/mid_century_lounge_chair.gltf"
+ },
+ "calathea_orbifolia_01": {
+  "file": "calathea_orbifolia_01/calathea_orbifolia_01.gltf"
+ },
+ "hatchback": {
+  "file": "hatchback.glb"
+ }
+}

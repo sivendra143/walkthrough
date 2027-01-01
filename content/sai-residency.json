@@ -1,0 +1,605 @@
+{
+  "id": "sai-residency",
+  "name": "Sai Residency",
+  "short": "SAI",
+  "kind": "tower",
+  "place": "MVP Colony, Visakhapatnam",
+  "headline": "Sai<br>Residency",
+  "lead": "15 floors, with one 4 BHK flat on each. Pick a floor, walk through every room in 3D, then step out to the garden and the pool.",
+  "facts": [
+    [
+      "Floors",
+      "15"
+    ],
+    [
+      "Flat on each floor",
+      "Only 1"
+    ],
+    [
+      "In every flat",
+      "4 BHK"
+    ],
+    [
+      "Places below",
+      "9"
+    ]
+  ],
+  "nav": [
+    [
+      "#live",
+      "Walkthrough"
+    ],
+    [
+      "#flat",
+      "The flat"
+    ],
+    [
+      "#rooms",
+      "Rooms"
+    ],
+    [
+      "#built",
+      "Day and night"
+    ],
+    [
+      "#look",
+      "The grounds"
+    ]
+  ],
+  "chips": [
+    [
+      "gate",
+      "Entrance gate"
+    ],
+    [
+      "lobby",
+      "Entrance lobby"
+    ],
+    [
+      "floor-9",
+      "9th floor flat"
+    ],
+    [
+      "floor-15",
+      "Top floor flat"
+    ],
+    [
+      "garden",
+      "Garden"
+    ],
+    [
+      "pool",
+      "Swimming pool"
+    ],
+    [
+      "gym",
+      "Gym"
+    ],
+    [
+      "games",
+      "Table tennis and games"
+    ],
+    [
+      "kids",
+      "Kids play area"
+    ],
+    [
+      "court",
+      "Basketball court"
+    ],
+    [
+      "parking",
+      "Car parking"
+    ]
+  ],
+  "rooms": [
+    [
+      "hall",
+      "Hall",
+      "TV wall, sofas and the balcony beside it"
+    ],
+    [
+      "drawing",
+      "Drawing room",
+      "A separate sitting room for guests"
+    ],
+    [
+      "dining",
+      "Dining",
+      "Open to the hall and the kitchen"
+    ],
+    [
+      "kitchen",
+      "Kitchen",
+      "An island in the middle, window in front"
+    ],
+    [
+      "master",
+      "Master bedroom",
+      "With its own bathroom"
+    ],
+    [
+      "bed2",
+      "Bedroom 2",
+      "Wide windows on the front"
+    ],
+    [
+      "bed3",
+      "Bedroom 3",
+      "With space for a study desk"
+    ],
+    [
+      "bed4",
+      "Bedroom 4",
+      "A quiet corner at the back"
+    ]
+  ],
+  "grounds": [
+    [
+      "pool",
+      "Swimming pool",
+      "With loungers and umbrellas along the side."
+    ],
+    [
+      "kids",
+      "Kids play area",
+      "Soft ground, swings and a roundabout."
+    ],
+    [
+      "gym",
+      "Gym",
+      "Machines, weights and a mirror wall."
+    ],
+    [
+      "garden",
+      "Garden",
+      "A walking track, flower beds and a gazebo."
+    ],
+    [
+      "court",
+      "Basketball court",
+      "Full court with a fence around it."
+    ],
+    [
+      "lobby",
+      "Entrance lobby",
+      "Two lifts and a place to sit."
+    ],
+    [
+      "games",
+      "Table tennis and games",
+      "An indoor room next to the gym."
+    ]
+  ],
+  "end": [
+    "See it before you visit",
+    "Go up to any floor, walk through the rooms and look out from the balcony."
+  ],
+  "contact": "",
+  "shots": {
+    "hero": {
+      "pos": [
+        70,
+        37,
+        120
+      ],
+      "look": [
+        27,
+        29,
+        38
+      ],
+      "fov": 48,
+      "hide": true
+    },
+    "hero-tall": {
+      "pos": [
+        52,
+        46,
+        116
+      ],
+      "look": [
+        31,
+        36,
+        34
+      ],
+      "fov": 38,
+      "hide": true
+    },
+    "day": {
+      "pos": [
+        84,
+        28,
+        106
+      ],
+      "look": [
+        32,
+        22,
+        34
+      ],
+      "fov": 42,
+      "hide": true
+    },
+    "eve": {
+      "pos": [
+        86,
+        54,
+        132
+      ],
+      "look": [
+        31,
+        28,
+        34
+      ],
+      "fov": 34,
+      "hide": true,
+      "night": true
+    },
+    "pool": {
+      "pos": [
+        70,
+        5.5,
+        62
+      ],
+      "look": [
+        56,
+        1,
+        42
+      ],
+      "fov": 50,
+      "hide": true
+    },
+    "kids": {
+      "pos": [
+        -34,
+        6,
+        40
+      ],
+      "look": [
+        -20,
+        1,
+        26
+      ],
+      "fov": 46,
+      "hide": true
+    },
+    "gym": {
+      "pos": [
+        50.5,
+        2.2,
+        20.4
+      ],
+      "look": [
+        57,
+        1.3,
+        10.5
+      ],
+      "fov": 62,
+      "hide": true
+    },
+    "garden": {
+      "pos": [
+        -38,
+        4,
+        26
+      ],
+      "look": [
+        -22,
+        1,
+        6
+      ],
+      "fov": 52,
+      "hide": true
+    },
+    "court": {
+      "pos": [
+        -36,
+        6,
+        72
+      ],
+      "look": [
+        -22,
+        1,
+        57
+      ],
+      "fov": 50,
+      "hide": true
+    },
+    "lobby": {
+      "pos": [
+        24,
+        2.0,
+        38
+      ],
+      "look": [
+        33,
+        1.4,
+        28
+      ],
+      "fov": 64,
+      "hide": true
+    },
+    "games": {
+      "pos": [
+        57.5,
+        2.4,
+        19.6
+      ],
+      "look": [
+        61,
+        1.2,
+        11
+      ],
+      "fov": 62,
+      "hide": true
+    },
+    "hall": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "hall"
+    },
+    "drawing": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "drawing"
+    },
+    "dining": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "dining"
+    },
+    "kitchen": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "kitchen"
+    },
+    "master": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "master"
+    },
+    "bed2": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "bed2"
+    },
+    "bed3": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "bed3"
+    },
+    "bed4": {
+      "floor": 9,
+      "pos": [
+        0,
+        1.62,
+        0
+      ],
+      "look": [
+        0,
+        1.3,
+        0
+      ],
+      "fov": 58,
+      "hide": true,
+      "room": "bed4"
+    },
+    "gate": {
+      "pos": [
+        46,
+        9,
+        98
+      ],
+      "look": [
+        27,
+        3.4,
+        75
+      ],
+      "fov": 52,
+      "hide": true
+    },
+    "car": {
+      "pos": [
+        37,
+        4.2,
+        68
+      ],
+      "look": [
+        26.8,
+        1.0,
+        75.5
+      ],
+      "fov": 46,
+      "hide": true
+    },
+    "clay-a": {
+      "floor": 9,
+      "pos": [
+        29.0,
+        34.18,
+        35.0
+      ],
+      "look": [
+        29.0,
+        34.18,
+        41.6
+      ],
+      "fov": 40,
+      "hide": true,
+      "clay": true
+    },
+    "clay-b": {
+      "floor": 9,
+      "pos": [
+        32.6,
+        34.18,
+        37.4
+      ],
+      "look": [
+        36.6,
+        34.18,
+        37.9
+      ],
+      "fov": 40,
+      "hide": true,
+      "clay": true
+    },
+    "clay-c": {
+      "floor": 9,
+      "pos": [
+        24.6,
+        34.18,
+        35.0
+      ],
+      "look": [
+        20.8,
+        34.18,
+        37.9
+      ],
+      "fov": 40,
+      "hide": true,
+      "clay": true
+    },
+    "clay-d": {
+      "floor": 9,
+      "pos": [
+        35.6,
+        34.18,
+        41.1
+      ],
+      "look": [
+        26.4,
+        34.18,
+        41.4
+      ],
+      "fov": 44,
+      "hide": true,
+      "clay": true
+    },
+    "v7-master": {
+      "floor": 9,
+      "pos": [
+        24.8,
+        34.18,
+        39.4
+      ],
+      "look": [
+        20.4,
+        34.18,
+        36.6
+      ],
+      "fov": 40,
+      "hide": true,
+      "clay": true
+    },
+    "v8-drawing": {
+      "floor": 9,
+      "pos": [
+        32.2,
+        34.18,
+        39.6
+      ],
+      "look": [
+        36.2,
+        34.18,
+        35.4
+      ],
+      "fov": 40,
+      "hide": true,
+      "clay": true
+    },
+    "v6-hall": {
+      "floor": 9,
+      "pos": [
+        25.8,
+        34.18,
+        35.2
+      ],
+      "look": [
+        31.2,
+        34.18,
+        39.4
+      ],
+      "fov": 40,
+      "hide": true,
+      "clay": true
+    }
+  },
+  "intro": "15 floors, one 4 BHK flat on each. Click a floor, a car or a place to go there."
+}

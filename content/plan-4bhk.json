@@ -1,0 +1,183 @@
+{
+ "id": "4bhk-22x16",
+ "w": 22,
+ "d": 16.3,
+ "rooms": [
+  [
+   "bed3",
+   "Bedroom 3",
+   0,
+   0,
+   5.2,
+   4.6
+  ],
+  [
+   "bath3",
+   "Bathroom",
+   0,
+   4.6,
+   3.4,
+   6.4
+  ],
+  [
+   "bathM",
+   "Master bathroom",
+   0,
+   6.4,
+   3.4,
+   8.4
+  ],
+  [
+   "passW",
+   "Passage",
+   3.4,
+   4.6,
+   5.2,
+   8.4
+  ],
+  [
+   "master",
+   "Master bedroom",
+   0,
+   8.4,
+   5.2,
+   14
+  ],
+  [
+   "kitchen",
+   "Kitchen",
+   5.2,
+   0,
+   9.6,
+   5
+  ],
+  [
+   "utility",
+   "Utility",
+   9.6,
+   0,
+   11.4,
+   2.4
+  ],
+  [
+   "stl",
+   "Servant toilet",
+   9.6,
+   2.4,
+   11.4,
+   4.2
+  ],
+  [
+   "servant",
+   "Servant room",
+   11.4,
+   0,
+   14,
+   3.2
+  ],
+  [
+   "slobby",
+   "Service lobby",
+   11.4,
+   3.2,
+   14,
+   5
+  ],
+  [
+   "core",
+   "Lift and stair",
+   14,
+   0,
+   16.8,
+   5
+  ],
+  [
+   "dining",
+   "Dining",
+   5.2,
+   5,
+   11.2,
+   8.4
+  ],
+  [
+   "foyer",
+   "Entrance",
+   11.2,
+   5,
+   16.8,
+   8.4
+  ],
+  [
+   "powder",
+   "Guest toilet",
+   13.4,
+   6.6,
+   15,
+   8.4
+  ],
+  [
+   "hall",
+   "Hall",
+   5.2,
+   8.4,
+   11.6,
+   14
+  ],
+  [
+   "drawing",
+   "Drawing room",
+   11.6,
+   8.4,
+   16.8,
+   14
+  ],
+  [
+   "balcony",
+   "Balcony",
+   5.2,
+   14,
+   16.8,
+   16.3
+  ],
+  [
+   "bed4",
+   "Bedroom 4",
+   16.8,
+   0,
+   22,
+   4.6
+  ],
+  [
+   "bath4",
+   "Bathroom",
+   18.1,
+   4.6,
+   22,
+   6.5
+  ],
+  [
+   "bath2",
+   "Bathroom",
+   18.1,
+   6.5,
+   22,
+   8.4
+  ],
+  [
+   "passE",
+   "Passage",
+   16.8,
+   4.6,
+   18.1,
+   8.4
+  ],
+  [
+   "bed2",
+   "Bedroom 2",
+   16.8,
+   8.4,
+   22,
+   14
+  ]
+ ]
+}

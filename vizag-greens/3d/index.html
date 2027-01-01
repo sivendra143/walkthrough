@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vizag Greens in 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e3234">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="../../assets/brand/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../assets/app.css?v=202701012115">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body data-c="vizag-greens">
+<canvas id="view" tabindex="0" aria-label="3D view"></canvas>
+<header id="intro"><h1><img src="../../assets/brand/logo-mark.svg" alt="" width="92" height="100"><span>Vizag<small>Greens</small></span></h1><p>84 plots and 18 shops in three blocks. Click a plot to see its size, or take the tour.</p></header>
+<div id="tag" hidden></div>
+<div id="where" hidden><strong id="wfloor"></strong><span id="wroom"></span></div>
+<nav id="bar" aria-label="Views">
+  <button id="b-tour" type="button">Tour</button>
+  <button id="b-lift" type="button">Floors</button>
+  <button id="b-places" type="button">Places</button>
+  <button id="b-out" type="button">Outside</button>
+</nav>
+<nav id="tog" aria-label="Options">
+  <button id="b-night" type="button" aria-pressed="false">Night</button>
+  <button id="b-lamp" type="button" aria-pressed="true" hidden>Lights off</button>
+  <button id="b-map" type="button" aria-pressed="true" hidden>Hide plan</button>
+  <button id="b-help" type="button">Help</button>
+</nav>
+<div id="stick" role="application" aria-label="Move to walk"><i></i></div>
+<div id="cap" role="status" hidden></div>
+<section id="lift" class="sheet" hidden aria-label="Lift"><div class="top"><h2>Which floor?</h2><button type="button" aria-label="Close">✕</button></div><div id="keys"></div></section>
+<section id="places" class="sheet" hidden aria-label="Places to visit"><div class="top"><h2>Where would you like to go?</h2><button type="button" aria-label="Close">✕</button></div><div id="plist"></div></section>
+<section id="help" class="sheet" hidden aria-label="How to move">
+  <div class="top"><h2>How to move</h2><button type="button" aria-label="Close">✕</button></div>
+  <dl class="desk"><dt>↑ ↓</dt><dd>Walk forward and back, or hold the buttons on screen</dd><dt>← →</dt><dd>Turn left and right</dd><dt>Shift</dt><dd>Walk faster</dd><dt>Mouse</dt><dd>Drag to look around</dd><dt>+ −</dt><dd>Zoom in and out. The wheel works too</dd><dt>Click the ground</dt><dd>Walk to that spot</dd><dt>Click things</dt><dd>Go to a floor, a car or a place. Switch the lights</dd></dl>
+  <dl class="touch"><dt>Tour</dt><dd>Sit back and see everything, one place after another</dd><dt>Round stick</dt><dd>Push up to walk, sideways to turn</dd><dt>One finger</dt><dd>Drag anywhere to look around</dd><dt>+ −</dt><dd>Zoom in and out</dd><dt>Tap the floor</dt><dd>Walk to that spot</dd><dt>Tap things</dt><dd>Go to a floor or a place, switch the lights</dd></dl>
+  <h3>About this model</h3>
+  <p class="cr">Built from the flat plan and the site layout. Room sizes are approximate. Furniture, cars and planting are shown to give a feel of the place, and are not part of the sale.</p>
+</section>
+<canvas id="map" width="190" height="190" hidden aria-label="Plan and your position"></canvas>
+<div id="pad" role="group" aria-label="Move">
+  <button type="button" data-k="up" aria-label="Forward"><svg viewBox="0 0 24 24"><path d="M12 5l8 11H4z"/></svg></button>
+  <button type="button" data-k="left" aria-label="Turn left"><svg viewBox="0 0 24 24"><path d="M5 12l11-8v16z"/></svg></button>
+  <button type="button" data-k="down" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M12 19L4 8h16z"/></svg></button>
+  <button type="button" data-k="right" aria-label="Turn right"><svg viewBox="0 0 24 24"><path d="M19 12L8 20V4z"/></svg></button>
+</div>
+<div id="zoom" role="group" aria-label="Zoom"><button id="z-in" type="button" aria-label="Zoom in">+</button><button id="z-out" type="button" aria-label="Zoom out">−</button></div>
+<div id="build">build 202701012115</div>
+<div id="note" role="status" hidden></div>
+<div id="load"><div><img src="../../assets/brand/logo-mark.svg" alt="" width="110" height="120"><p id="ltext">Vizag Greens</p><p id="lstep"></p><div id="ltrack"><i id="lbar"></i></div></div></div>
+<script>addEventListener('error',e=>{document.title='ERR '+(e.message||e.error)+' @'+(e.filename||'').split('/').pop()+':'+e.lineno});
+addEventListener('unhandledrejection',e=>{document.title='REJ '+(e.reason&&e.reason.message||e.reason)});</script>
+<script type="module" src="../../engine/app.js?v=202701012115"></script>
+</body>
+</html>

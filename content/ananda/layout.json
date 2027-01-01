@@ -1,0 +1,843 @@
+{
+ "project": "Ananda Nilayam, Cherry Group",
+ "source": "ananda-p2-db5a8594.jpg layout sheet, 1870x1210 px",
+ "authorities": {
+  "layout_permission": "LP No. 60/2023/1167/VMRDA/DPMS",
+  "rera": "AP RERA PO2270274493",
+  "extent": "31 acres VMRDA layout"
+ },
+ "scale_note": "Sheet is not to uniform scale: roads and plot depths measure true (40 ft road = 34-36 px, 60 ft depth = ~52 px at 0.348 m/px) but plot widths are drawn about 1.9x wide. Geometry comes from printed dimensions; the sheet supplies topology only.",
+ "plot_numbers": "268 saleable plots, numbered 7 to 274 with no gaps. Numbers 1-6 are not plot numbers: the six non-sale items are Amenity-1 to Amenity-5 and one utility plot.",
+ "blocks": {
+  "0": {
+   "plots": [
+    130,
+    129,
+    128,
+    127,
+    126,
+    125,
+    124,
+    123,
+    122,
+    121,
+    120,
+    119,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141
+   ],
+   "depth": "60",
+   "widths": [
+    "29'-9\"",
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "gaps": [
+    "131 marked 44'-3\""
+   ],
+   "bbox": [
+    1139,
+    84,
+    1238,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 0.96
+   }
+  },
+  "1": {
+   "plots": [
+    242,
+    241,
+    240,
+    239,
+    238,
+    237,
+    236,
+    235,
+    234,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251
+   ],
+   "depth": "65",
+   "widths": [
+    "40'"
+   ],
+   "note": "red annotation 40' x 65'",
+   "bbox": [
+    1410,
+    85,
+    1517,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "2": {
+   "plots": [
+    259,
+    258,
+    257,
+    256,
+    255,
+    254,
+    253,
+    252,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "depth": "65",
+   "widths": [
+    "40'"
+   ],
+   "note": "red annotation 40' x 65'",
+   "bbox": [
+    1554,
+    109,
+    1660,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.05,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "3": {
+   "plots": [
+    205,
+    204,
+    203,
+    202,
+    201,
+    200,
+    199,
+    198,
+    197,
+    196,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "bbox": [
+    1275,
+    123,
+    1374,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "4": {
+   "plots": [
+    274,
+    273,
+    272,
+    271,
+    270,
+    269,
+    268
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "bbox": [
+    1698,
+    190,
+    1747,
+    382
+   ],
+   "fronts": [
+    "W"
+   ],
+   "road_frac": {
+    "N": 0.03,
+    "S": 0.02,
+    "W": 1.0,
+    "E": 0.05
+   }
+  },
+  "5": {
+   "plots": [
+    17,
+    16,
+    15,
+    14,
+    18,
+    19,
+    20
+   ],
+   "depth": "70",
+   "widths": [
+    "37'-10\"",
+    "60'-10\"",
+    "40'"
+   ],
+   "note": "Mortgage Plots",
+   "bbox": [
+    445,
+    236,
+    561,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 0.82
+   }
+  },
+  "6": {
+   "plots": [
+    74,
+    73,
+    72,
+    71,
+    70,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "bbox": [
+    1004,
+    219,
+    1103,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 0.77,
+    "E": 1.0
+   }
+  },
+  "7": {
+   "plots": [
+    52,
+    51,
+    50,
+    49,
+    48,
+    53,
+    54,
+    55
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'; 52 marked 38'-7\", 53 marked 41'-11\"",
+   "bbox": [
+    733,
+    257,
+    831,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 0.98,
+    "E": 0.74
+   }
+  },
+  "8": {
+   "plots": [
+    37,
+    38,
+    39,
+    40
+   ],
+   "depth": "60",
+   "widths": [
+    "40'",
+    "50'"
+   ],
+   "note": "Mortgage Plots",
+   "bbox": [
+    597,
+    321,
+    696,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 0.98
+   }
+  },
+  "9": {
+   "plots": [
+    60,
+    61,
+    59,
+    62
+   ],
+   "depth": "60",
+   "widths": [
+    "40'",
+    "43'"
+   ],
+   "note": "pink strip (utility) on the north edge",
+   "bbox": [
+    869,
+    325,
+    968,
+    395
+   ],
+   "fronts": [
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 0.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "10": {
+   "plots": [
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "depth": "70",
+   "widths": [
+    "40'"
+   ],
+   "note": "red annotation 40' x 70'; Mortgage Plots",
+   "bbox": [
+    445,
+    431,
+    561,
+    678
+   ],
+   "fronts": [
+    "N",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.0,
+    "W": 0.97,
+    "E": 1.0
+   }
+  },
+  "11": {
+   "plots": [
+    36,
+    35,
+    34,
+    33,
+    32,
+    31,
+    30,
+    29,
+    28,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'; Mortgage Plots",
+   "bbox": [
+    597,
+    431,
+    696,
+    684
+   ],
+   "fronts": [
+    "N",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.0,
+    "W": 0.92,
+    "E": 0.53
+   }
+  },
+  "12": {
+   "plots": [
+    47,
+    56,
+    46,
+    57
+   ],
+   "depth": "60",
+   "widths": [
+    "40'"
+   ],
+   "note": "",
+   "bbox": [
+    733,
+    431,
+    832,
+    496
+   ],
+   "fronts": [
+    "N",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "13": {
+   "plots": [
+    58,
+    63
+   ],
+   "depth": "60",
+   "widths": [
+    "40'",
+    "23'-11\""
+   ],
+   "note": "",
+   "bbox": [
+    868,
+    431,
+    967,
+    452
+   ],
+   "fronts": [
+    "N",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "14": {
+   "plots": [
+    69,
+    68,
+    67,
+    66,
+    65,
+    64,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91
+   ],
+   "depth": "60 / 95",
+   "widths": [
+    "30'",
+    "67'-3\"",
+    "90'"
+   ],
+   "note": "red annotation 30' x 60' on the upper half; 88-91 are deeper plots at 95'",
+   "bbox": [
+    1004,
+    431,
+    1103,
+    804
+   ],
+   "fronts": [
+    "N",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.0,
+    "W": 0.47,
+    "E": 1.0
+   }
+  },
+  "15": {
+   "plots": [
+    118,
+    117,
+    116,
+    115,
+    114,
+    113,
+    112,
+    111,
+    110,
+    109,
+    108,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "bbox": [
+    1139,
+    431,
+    1239,
+    721
+   ],
+   "fronts": [
+    "N",
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "16": {
+   "plots": [
+    195,
+    194,
+    193,
+    192,
+    191,
+    190,
+    189,
+    188,
+    187,
+    186,
+    185,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "bbox": [
+    1275,
+    431,
+    1374,
+    721
+   ],
+   "fronts": [
+    "N",
+    "S",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 1.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "17": {
+   "plots": [
+    231,
+    232,
+    233,
+    230,
+    229,
+    228,
+    227
+   ],
+   "depth": "60",
+   "widths": [
+    "30'",
+    "40'"
+   ],
+   "note": "Open Space on the east",
+   "bbox": [
+    1410,
+    431,
+    1518,
+    581
+   ],
+   "fronts": [
+    "N",
+    "W"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.04,
+    "W": 1.0,
+    "E": 0.01
+   }
+  },
+  "18": {
+   "plots": [
+    107,
+    106,
+    105,
+    104,
+    103,
+    102,
+    101,
+    100,
+    99,
+    98,
+    97,
+    96,
+    95,
+    94,
+    93,
+    92,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "bbox": [
+    1139,
+    759,
+    1238,
+    1168
+   ],
+   "fronts": [
+    "N",
+    "W",
+    "E"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.0,
+    "W": 1.0,
+    "E": 1.0
+   }
+  },
+  "19": {
+   "plots": [
+    184,
+    183,
+    182,
+    181,
+    180,
+    179,
+    178,
+    177,
+    176,
+    175,
+    174,
+    173,
+    172,
+    171,
+    170,
+    169
+   ],
+   "depth": "60",
+   "widths": [
+    "30'"
+   ],
+   "note": "red annotation 30' x 60'",
+   "bbox": [
+    1275,
+    757,
+    1323,
+    1170
+   ],
+   "fronts": [
+    "N",
+    "W"
+   ],
+   "road_frac": {
+    "N": 1.0,
+    "S": 0.0,
+    "W": 1.0,
+    "E": 0.02
+   }
+  }
+ },
+ "non_sale": {
+  "amenity": [
+   {
+    "id": "Amenity-1",
+    "width": "47'-7\"",
+    "depth": "50'-2\""
+   },
+   {
+    "id": "Amenity-2",
+    "width": "51'-10\"",
+    "depth": "40'-6\""
+   },
+   {
+    "id": "Amenity-3",
+    "width": "61'-11\"",
+    "depth": "42'"
+   },
+   {
+    "id": "Amenity-4",
+    "width": "73'-1\"",
+    "depth": "58'"
+   },
+   {
+    "id": "Amenity-5",
+    "width": "96'-5\"",
+    "depth": "61'"
+   }
+  ],
+  "utility": "one utility plot beside the central spine road, north side",
+  "open_space": "green strips inside the layout, notably east of block 17 and along the eastern edge"
+ },
+ "unassigned": [],
+ "next": "Lay blocks on the road grid at true scale: 40 ft carriageways, blocks as strips between them, plots from printed widths. Wire to 3D after the block table is accepted."
+}
